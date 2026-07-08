@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Время Волшебства</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, sans-serif;
+}
+
+body{
+background:#080808;
+color:#fff;
+}
+
+.hero{
+
+height:100vh;
+
+background:
+linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.85)),
+url("https://images.unsplash.com/photo-1519741497674-611481863552?w=1600");
+
+background-size:cover;
+background-position:center;
+
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+padding:20px;
+
+}
+
+
+.hero h1{
+
+font-size:55px;
+color:#d4af37;
+margin-bottom:15px;
+
+}
+
+
+.hero h3{
+
+font-size:25px;
+font-weight:normal;
+margin-bottom:20px;
+
+}
+
+
+.hero p{
+
+font-size:20px;
+line-height:1.5;
+margin-bottom:35px;
+
+}
+
+
+.btn{
+
+background:#25D366;
+color:white;
+text-decoration:none;
+
+padding:17px 35px;
+
+border-radius:50px;
+
+font-size:18px;
+
+font-weight:bold;
+
+display:inline-block;
+
+}
+
+
+section{
+
+padding:70px 20px;
+
+}
+
+
+.title{
+
+text-align:center;
+
+font-size:40px;
+
+color:#d4af37;
+
+margin-bottom:45px;
+
+}
+
+
+.cards{
+
+max-width:1200px;
+
+margin:auto;
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+
+gap:30px;
+
+}
+
+
+
+.card{
+
+height:420px;
+
+border-radius:25px;
+
+overflow:hidden;
+
+position:relative;
+
+background-size:cover;
+
+background-position:center;
+
+border:1px solid #d4af37;
+
+transition:.4s;
+
+}
+
+
+.card:hover{
+
+transform:translateY(-10px);
+
+box-shadow:0 0 30px #d4af37;
+
+}
+
+
+
+.card:before{
+
+content:"";
+
+position:absolute;
+
+inset:0;
+
+background:linear-gradient(
+transparent,
+rgba(0,0,0,.9)
+);
+
+}
+
+
+
+.info{
+
+position:absolute;
+
+bottom:0;
+
+padding:25px;
+
+z-index:2;
+
+}
+
+
+
+.info h2{
+
+color:#d4af37;
+
+font-size:28px;
+
+margin-bottom:15px;
+
+}
+
+
+.info p{
+
+font-size:18px;
+
+line-height:1.6;
+
+}
+
+
+.price{
+
+font-size:30px;
+
+font-weight:bold;
+
+margin-top:15px;
+
+}
+
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<div class="hero">
+
+<div>
+
+<h1>✨ Время Волшебства ✨</h1>
+
+<h3>
+Там, где начинается волшебство…
+</h3>
+
+<p>
+Создаем незабываемую атмосферу<br>
+на вашей свадьбе
+</p>
+
+
+<a class="btn" href="https://wa.me/79096351270">
+
+Написать в WhatsApp
+
+</a>
+
+</div>
+
+</div><section>
+
+<h2 class="title">
+Наши услуги
+</h2>
+
+
+<div class="cards">
+
+
+<!-- ДЫМ -->
+
+<div class="card" style="background-image:url('https://images.unsplash.com/photo-1507504031003-b417219a0fde?w=900');">
+
+<div class="info">
+
+<h2>💨 Дым-машина</h2>
+
+<p>
+Первый танец молодожёнов<br>
+в облаках нежного дыма.
+</p>
+
+<div class="price">
+10 000 ₽
+</div>
+
+</div>
+
+</div>
+
+
+
+<!-- ЛАЗЕР -->
+
+<div class="card" style="background-image:url('https://images.unsplash.com/photo-1531058020387-3be344556be6?w=900');">
+
+<div class="info">
+
+<h2>🌈 Лазерная проекция</h2>
+
+<p>
+Имена молодожёнов,<br>
+сердца и уникальные эффекты.
+</p>
+
+<div class="price">
+10 000 ₽
+</div>
+
+</div>
+
+</div>
+
+
+
+
+<!-- ФОНТАНЫ -->
+
+<div class="card" style="background-image:url('https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?w=900');">
+
+<div class="info">
+
+<h2>✨ Холодные фонтаны</h2>
+
+<p>
+8 шт — 8 000 ₽<br>
+10 шт — 10 000 ₽<br>
+12 шт — 12 000 ₽<br>
+14 шт — 14 000 ₽<br>
+16 шт — 16 000 ₽
+</p>
+
+</div>
+
+</div>
+
+
+
+
+<!-- СНЕГ -->
+
+<div class="card" style="background-image:url('https://images.unsplash.com/photo-1519225421980-715cb0215aed?w=900');">
+
+<div class="info">
+
+<h2>❄️ Снег</h2>
+
+<p>
+Красивый эффект снегопада<br>
+для свадебной фотозоны.
+</p>
+
+</div>
+
+</div>
+
+
+
+
+<!-- КОНФЕТТИ -->
+
+<div class="card" style="background-image:url('https://images.unsplash.com/photo-1519167758481-83f550bb49b3?w=900');">
+
+<div class="info">
+
+<h2>🎉 Конфетти</h2>
+
+<p>
+Яркий финал вашего<br>
+праздничного момента.
+</p>
+
+</div>
+
+</div>
+
+
+
+
+<!-- НАБОР 5 В 1 -->
+
+<div class="card" style="background-image:url('https://images.unsplash.com/photo-1519741497674-611481863552?w=900');">
+
+<div class="info">
+
+<h2>👑 Свадебный набор 5 в 1</h2>
+
+<p>
+
+✔ Снег<br>
+✔ Конфетти<br>
+✔ Лазерная проекция<br>
+✔ Дым-машина<br>
+✔ Холодные фонтаны
+
+</p>
+
+
+<div class="price">
+25 000 ₽
+</div>
+
+
+</div>
+
+</div>
+
+
+
+
+<!-- НАБОР 4 В 1 -->
+
+<div class="card" style="background-image:url('https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?w=900');">
+
+<div class="info">
+
+<h2>⭐ Свадебный набор 4 в 1</h2>
+
+<p>
+
+✔ Снег<br>
+✔ Конфетти<br>
+✔ Дым-машина<br>
+✔ Холодные фонтаны
+
+</p>
+
+
+<div class="price">
+20 000 ₽
+</div>
+
+
+</div>
+
+</div>
+
+
+</div>
+
+</section>
+
+
+
+<section style="background:#111;text-align:center;">
+
+
+<h2 class="title">
+Контакты
+</h2>
+
+
+<p style="font-size:22px;">
+📞 +7 (909) 635-12-70
+</p>
+
+
+<br>
+
+
+<a class="btn" href="https://wa.me/79096351270">
+Написать в WhatsApp
+</a>
+
+
+</section>
+
+
+
+<footer style="background:black;text-align:center;padding:25px;color:#777;">
+
+✨ Время Волшебства © 2026
+
+</footer>
+
+
+</body>
+
+</html>
